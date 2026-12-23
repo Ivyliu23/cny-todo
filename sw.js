@@ -1,4 +1,4 @@
-const CACHE_NAME = 'cny-todo-shell-v2';
+const CACHE_NAME = 'cny-todo-shell-v3';
 
 const PRECACHE_URLS = [
   './',
