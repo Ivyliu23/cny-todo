@@ -1,0 +1,25 @@
+{
+  "name": "岁末轻装清单 · 2026→2027",
+  "short_name": "岁末清单",
+  "description": "12/23 至春节前的个人与工作收官随身清单，离线可用，随时勾选与补充",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F7F4EE",
+  "theme_color": "#F7F4EE",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
